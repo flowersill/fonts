@@ -1,6 +1,6 @@
-# Flowersill Fonts
+# fonts
 
-Twelve typefaces inspired by metaphors for identity. Each is drawn as coordinate paths and built into a real TrueType font.
+Twelve typefaces made agents, inspired by conversation history. Each is drawn as coordinate paths and built into a real TrueType font.
 
 
 ## Afterglass
